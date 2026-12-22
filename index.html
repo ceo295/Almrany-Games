@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b2233">
+  <meta name="description" content="Marafi — a bilingual turn-based trading game across five illustrated ports, by Almrany Games.">
+  <title>مرافئ • Almrany Games</title>
+  <link rel="stylesheet" href="game/style.css">
+  <script defer src="game/engine.js"></script>
+  <script defer src="game/chart.js"></script>
+  <script defer src="game/icons.js"></script>
+  <script defer src="game/text.js"></script>
+  <script defer src="game/app.js"></script>
+</head>
+<body>
+  <noscript>تحتاج اللعبة إلى تفعيل JavaScript. Enable JavaScript to play.</noscript>
+  <header><div id="top" class="frame"></div></header>
+  <main class="frame">
+    <div class="ocean">
+      <section id="map">
+        <svg id="chart" dir="ltr" viewBox="0 0 900 560" preserveAspectRatio="none" aria-hidden="true">
+          <g id="islands"></g><g id="paths"></g><g id="vessel"></g>
+        </svg>
+        <div id="pins"></div>
+        <div id="climate"></div>
+        <div id="map-tools"></div>
+        <div id="notice" role="status" aria-live="polite"></div>
+      </section>
+      <section id="mission"></section>
+    </div>
+    <section id="plan"></section>
+  </main>
+  <footer id="foot" class="frame"></footer>
+  <dialog id="dialog" aria-labelledby="modal-title"></dialog>
+</body>
+</html>
